@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <title>LocalDrop Pro — Share Without Limits</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+        <a class="brand" href="/">
+            <div class="brand-mark">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"
+                          stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <span>Local<span>Drop</span></span>
+            <small>PRO</small>
+        </a>
+
+        <div class="network-pill">
+            <span class="live-dot"></span>
+            <span>Local network</span>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero-label">
+                <span class="sparkle">✦</span>
+                PRIVATE FILE SHARING
+            </div>
+
+            <h1>Move files.<br><span>Not limits.</span></h1>
+
+            <p class="hero-description">
+                Your files. Your devices. Your network.
+                Share anything with a simple scan.
+            </p>
+        </section>
+
+        <section class="workspace">
+            <div class="workspace-header">
+                <div>
+                    <h2>Send a file</h2>
+                    <p>Upload from this device to your phone</p>
+                </div>
+                <div class="secure-tag">
+                    <span>●</span> Local transfer
+                </div>
+            </div>
+
+            <div class="dropzone" id="dropzone">
+                <input type="file" id="fileInput" multiple hidden>
+
+                <div class="drop-visual">
+                    <div class="upload-symbol">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M12 16V4m0 0L7 9m5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"
+                                  stroke="currentColor" stroke-width="1.8"
+                                  stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <h3>Drag & drop your files</h3>
+                <p class="drop-subtitle">or browse files from your computer</p>
+
+                <button class="browse-btn" id="browseBtn" type="button">
+                    Browse files <span>↗</span>
+                </button>
+
+                <div class="drop-meta">
+                    <span>Any file type</span>
+                    <i></i>
+                    <span>Up to 500 MB each</span>
+                </div>
+            </div>
+
+            <div class="file-list" id="fileList"></div>
+
+            <div class="upload-progress" id="uploadProgress">
+                <div class="progress-heading">
+                    <span id="progressLabel">Preparing transfer</span>
+                    <strong id="progressValue">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="error-box" id="errorBox"></div>
+
+            <button class="send-btn" id="sendBtn" disabled>
+                <span>Generate QR codes</span>
+                <span class="send-arrow">→</span>
+            </button>
+
+            <section class="results" id="results">
+                <div class="results-heading">
+                    <div class="ready-icon">✓</div>
+                    <div>
+                        <h2>Ready to receive</h2>
+                        <p>Scan a QR code with your phone camera.</p>
+                    </div>
+                </div>
+
+                <div class="qr-grid" id="qrGrid"></div>
+
+                <div class="expiry-note">
+                    <span>◷</span>
+                    Download links expire after 1 hour.
+                </div>
+
+                <button class="reset-btn" id="resetBtn" type="button">
+                    Share more files
+                </button>
+            </section>
+        </section>
+
+        <section class="steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <div>
+                    <strong>Select</strong>
+                    <span>Choose your files</span>
+                </div>
+            </div>
+
+            <div class="step-connector"></div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <div>
+                    <strong>Scan</strong>
+                    <span>Open the QR code</span>
+                </div>
+            </div>
+
+            <div class="step-connector"></div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <div>
+                    <strong>Receive</strong>
+                    <span>Download to phone</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span class="footer-brand">LocalDrop Pro</span>
+            <span>Made for your local network.</span>
+        </footer>
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>
+>
